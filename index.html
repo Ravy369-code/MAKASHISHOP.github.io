@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAKASHI SHOP | Premium Electronics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">MAKASHI<span>SHOP</span></div>
+            <div class="category-filters">
+                <button class="filter-btn active" onclick="filterSelection('all')">All Products</button>
+                <button class="filter-btn" onclick="filterSelection('computers')">Computers</button>
+                <button class="filter-btn" onclick="filterSelection('phones')">Phones</button> 
+                <button class="filter-btn" onclick="filterSelection('acc')">Accessories</button>
+            </div>
+            <div class="cart-icon">🛒 <span id="cart-count">0</span></div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>មានលក់កំព្យូទ៏រ ទូរស័ព្ទ និងគ្រឿងបន្លាស់ផ្សេងៗ</h1>
+            <p>ផលិតផលមានគុណភាពខ្ពស់ និងតម្លៃសមរម្យ</p>
+            <p>សូមទំនាក់ទំនងតាមលេខៈ​ 096 283 4874 / 086 586 053</p>
+        </section>
+
+        <div class="product-grid">
+            <div class="product-card computers">
+                <img src="4389d5d9daa3766820717d7e935c528f.jpg" alt="Laptop">
+                <h3>Asus ROG Strix SCAR 18 Gaming </h3>
+                <li>
+                    <p>Intel Core i9-13980HX</p>
+                    <p>NVIDIA GeForce RTX 4090</p>
+                    <p>32GB RAM, 2TB SSD</p>
+                    <p>18" QHD+ 240Hz Display</p>
+                </li>
+                <p class="price">$2,999</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="product-card computers">
+                <img src="e04bed90da577ea77cad..._imresizer.jpg" alt="Laptop">
+                <h3>ASUS ROG Strix G16 (2025) Gaming</h3>
+                <li>
+                    <p>Intel Core i7-13650HX</p>
+                    <p>NVIDIA GeForce RTX 4060</p>
+                    <p>16GB RAM, 512GB SSD</p>
+                    <p>16" FHD+ 165Hz Display</p>
+                </li>
+                <p class="price">$1,099</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="product-card computers">
+                <img src="de93756015719319d82280a9c06aa3da.jpg" alt="Laptop">
+                <h3>ASUS TUF Gaming A15 Gaming</h3>
+                <li>
+                    <p>AMD Ryzen 7 6800H</p>
+                    <p>NVIDIA GeForce RTX 3060</p>
+                    <p>16GB RAM, 512GB SSD</p>
+                    <p>15.6" FHD 144Hz Display</p>
+                </li>
+                <p class="price">$799</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="product-card computers">
+                <img src="aebf8858a9d8860ce514d1349b555236.jpg" alt="Laptop">
+                <h3>ASUS TUF Gaming f16 Gaming</h3>
+                <li>
+                    <p>Intel Core i5-13400H</p>
+                    <p>NVIDIA GeForce RTX 2050</p>
+                    <p>8GB RAM, 512GB SSD</p>
+                    <p>16" FHD 144Hz Display</p>
+                </li>
+                <p class="price">$899</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="product-card phones">
+                <img src="c910bfa44c41b98d9e8c..._imresizer.jpg" alt="Phone">
+                <h3>Asus ROG Phone 7 5G</h3>
+                <p>12GB RAM, 512GB Storage</p>
+                <p>6.7" OLED Display, 120Hz Refresh Rate</p>
+                <p class="price">$899</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="product-card phones">
+                <img src="bbc505b9176a8c231ebf762751c6b0b7.jpg" alt="Phone">
+                <h3>ASUS ROG PHONE 5S</h3>
+                <p>8GB RAM, 128GB Storage</p>
+                <p>6.78" AMOLED Display, 144Hz Refresh Rate</p>
+                <p class="price">$699</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="product-card phones">
+                <img src="ee76a1abcc6d67d03101..._imresizer.jpg" alt="Phone">
+                <h3>ASUS ROG PHONE 8 Pro</h3>
+                <p>16GB RAM, 512GB Storage</p>
+                <p>6.78" AMOLED Display, 165Hz Refresh Rate</p>
+                <p class="price">$799</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="product-card phones">
+                <img src="b2df1647ce5321575534..._imresizer.jpg" alt="Phone">
+                <h3>ASUS ROG PHONE 9 Pro</h3>
+                <p>16GB RAM, 512GB Storage</p>
+                <p>6.78" AMOLED Display, 240Hz Refresh Rate</p>
+                <p class="price">$899</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="product-card acc">
+                <img src="833529f270225ce02b4a..._imresizer.jpg" alt="Acc">
+                <h3>ASUS ROG Fusion II 500 Gaming </h3>
+                <p>Wireless Headset</p>
+                <p>Noise-canceling AI Mic, 7.1 Surround</p>
+                <p class="price">$249</p>
+                <button class="buy-btn">Add to Cart</button>
+            </div>
+            <div class="product-card acc">
+                <img src="unnamed_imresizer (1).jpg" alt="Acc">
+                <h3>Asus ROG Delta S Gaming</h3>
+                <p>Wired Headset</p>
+                <p>Hi-Res Audio, RGB Lighting</p>
+                <p class="price">$199</p>
+                <button class="buy-btn">Add to Cart</button>
+            </div>
+            <div class="product-card acc">
+                <img src="bfa61a8787513f38375399d9449a1f2c.jpg" alt="Acc">
+                <h3>ASUS TUF Gaming H1</h3>
+                <p>Wired Headset</p>
+                <p>7.1 Surround Sound, Noise-Canceling Mic</p>
+                <p class="price">$149</p>
+                <button class="buy-btn">Add to Cart</button>
+            </div>
+            <div class="product-card acc">
+                <img src="10fe2f693276c802782f..._imresizer.jpg" alt="Acc">
+                <h3>ASUS TUF Gaming H1 GEN II </h3>
+                <p>Wired Headset</p>
+                <p>7.2 Surround Sound, Noise-Canceling Mic</p>
+                <p class="price">$199</p>
+                <button class="buy-btn">Add to Cart</button>
+            </div>
+            <div class="product-card computers">
+                <img src="https://via.placeholder.com/250x200?text=Gaming+Desktop" alt="Desktop">
+                <h3>Nova Gaming Rig</h3>
+                <p class="price">$2,100.00</p>
+                <button class="buy-btn">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+
+</body>
+</html>
